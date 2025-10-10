@@ -20,5 +20,7 @@ from app1 import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('register',views.UserRegisterView.as_view(),name="register")
+    path('register',views.UserRegisterView.as_view(),name="register"),
+    path('otp_verify',views.VerifyOTP.as_view(),name="verify_otp"),
+    path('',views.LoginView.as_view(),name="login"),
 ]
